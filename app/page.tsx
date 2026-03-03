@@ -20,7 +20,7 @@ export default function Home() {
 
       {/* Description */}
       <p className="text-white/60 text-lg max-w-xl mb-12 leading-relaxed">
-        Passionné par le développement, le design et le cinéma. 
+        La vie d'une femme forte marquee par son esprit indépendant et sa passion pour le cinéma. 
         Découvrez mon parcours professionnel et mes coups de cœur cinématographiques.
       </p>
 

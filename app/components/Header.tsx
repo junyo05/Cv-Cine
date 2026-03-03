@@ -4,7 +4,7 @@ export default function Header() {
   return (
     <header className="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-8 py-5 bg-black border-b border-white/10">
       
-      {/* Logo */}
+      {/* Logo Titre */}
       <Link href="/" className="text-white font-bold text-lg">
         <span className="text-emerald-400">TRICIA</span>
         <span className="text-white"> THOROUM</span>
