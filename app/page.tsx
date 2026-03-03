@@ -1,65 +1,62 @@
-import Image from "next/image";
+import Link from 'next/link'
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <main className="min-h-screen bg-black flex flex-col items-center justify-center text-center px-6">
+      
+      {/* Badge disponibilité */}
+      <div className="mb-8 flex items-center gap-2 border border-white/20 rounded-full px-4 py-2 text-sm text-white/70">
+        <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        Disponible pour de nouvelles opportunités
+      </div>
+
+      {/* Titre */}
+      <h1 className="text-5xl md:text-7xl font-bold text-white mb-4 leading-tight">
+        Bienvenue dans
+      </h1>
+      <h1 className="text-5xl md:text-7xl font-bold text-emerald-400 mb-8 leading-tight">
+        mon univers
+      </h1>
+
+      {/* Description */}
+      <p className="text-white/60 text-lg max-w-xl mb-12 leading-relaxed">
+        Passionné par le développement, le design et le cinéma. 
+        Découvrez mon parcours professionnel et mes coups de cœur cinématographiques.
+      </p>
+
+      {/* Boutons */}
+      <div className="flex flex-col sm:flex-row gap-4 mb-24">
+        <Link
+          href="/cv"
+          className="bg-emerald-400 hover:bg-emerald-300 text-black font-semibold px-8 py-3 rounded-full transition-colors duration-200 flex items-center gap-2">
+          Découvrir mon CV 
+        </Link>
+        <Link
+          href="/series"
+          className="border border-white/20 hover:border-white/50 text-white font-semibold px-8 py-3 rounded-full transition-colors duration-200">
+          Mes films favoris
+        </Link>
+      </div>
+
+      {/* Séparateur */}
+      <div className="w-full max-w-2xl h-px bg-white/10 mb-12"></div>
+
+      {/* Stats */}
+      <div className="flex flex-col sm:flex-row gap-12 text-center">
+        <div>
+          <p className="text-emerald-400 text-4xl font-bold">3+</p>
+          <p className="text-white/50 text-sm mt-1">Années d'exp.</p>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+        {/* <div>
+          <p className="text-emerald-400 text-4xl font-bold">10+</p>
+          <p className="text-white/50 text-sm mt-1">Projets</p>
+        </div> */}
+        <div>
+          <p className="text-emerald-400 text-4xl font-bold">50+</p>
+          <p className="text-white/50 text-sm mt-1">Films vus</p>
         </div>
-      </main>
-    </div>
-  );
+      </div>
+
+    </main>
+  )
 }
